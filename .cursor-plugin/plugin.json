@@ -1,0 +1,15 @@
+{
+  "name": "caudals",
+  "displayName": "Caudals",
+  "version": "2.1.0",
+  "description": "Evaluate and monitor AI agents with Caudals from your editor and CI: write test questions, trace agents, run evaluations, gate releases on a pass rate, read results and verify signed webhooks.",
+  "author": {
+    "name": "Caudals",
+    "url": "https://caudals.com"
+  },
+  "homepage": "https://caudals.com",
+  "repository": "https://github.com/Caudals/skills",
+  "license": "MIT",
+  "keywords": ["ai-evaluation", "llm-evaluation", "evals", "chatbot-testing", "ai-agents", "release-gate", "ci", "webhooks"],
+  "logo": "assets/logo.svg"
+}
