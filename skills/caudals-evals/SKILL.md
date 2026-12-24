@@ -31,7 +31,7 @@ The documentation is the source of truth for every endpoint, field and SDK call.
 
 ## Before you start
 
-- **No account.** Caudals approves every account: https://v2.caudals.com/request-access. To see what it finds first, https://caudals.com/en/demo needs no account.
+- **No account.** Caudals approves every account: https://app.caudals.com/request-access. To see what it finds first, https://caudals.com/en/demo needs no account.
 - **Signing in.** Run `npx caudals login`, or `caudals login` from the Python package. It prints an address and a code: show both to the user, who approves in the browser. The command saves the key itself, so never ask for one in the chat. If it stops waiting, run it again: it picks up the same request.
 - **Key for CI.** An owner creates one in **Settings**, **API keys**. It goes in `CAUDALS_API_KEY`, in the CI's secrets. It starts with `caudals_sk_`. A token that starts with `evct_` belongs to the previous version and does not work here.
 - **Scopes.** `ingest` sends traces, `read` reads, `write` runs evaluations and publishes datasets. Ask for the least the task needs.
@@ -55,7 +55,7 @@ Useful before there is an account, and it sends nothing anywhere. Do not run the
 ```
 
 5. **Never invent a fact.** If the answer is not in the repository, write "Ask the team" as the right answer and say so when you show the file.
-6. **Show the questions** and ask what to correct. Then ask before opening https://v2.caudals.com/request-access.
+6. **Show the questions** and ask what to correct. Then ask before opening https://app.caudals.com/request-access.
 
 Once the user has access and has signed in, connect the agent ([docs](https://docs.caudals.com/connect.md)), turn the agreed questions into JSON Lines as [the CLI page](https://docs.caudals.com/cli.md) shows and publish them:
 

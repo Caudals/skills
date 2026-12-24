@@ -22,7 +22,7 @@ Try asking your agent:
 
 ## Setup
 
-1. [Request access](https://v2.caudals.com/request-access). The [demo](https://caudals.com/en/demo) needs no account.
+1. [Request access](https://app.caudals.com/request-access). The [demo](https://caudals.com/en/demo) needs no account.
 2. Run `npx caudals login` and approve it in the browser. The key is saved on your computer and never goes through the chat.
 3. For CI, create a key in **Settings**, **API keys** with the scopes you need and keep it as the secret `CAUDALS_API_KEY`. Never commit it.
 
